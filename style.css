@@ -1,0 +1,10 @@
+body{
+    background-color: rgb(193, 247, 247);
+    text-align: center;
+}
+
+.btn {
+    font-size: medium;
+    margin: 8px;
+    padding: 5px 20px;
+}
